@@ -1,0 +1,8 @@
+# Keep all data files out of the repository
+data/*
+!data/README.md
+
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.DS_Store
