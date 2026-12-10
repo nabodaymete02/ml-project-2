@@ -5,3 +5,5 @@ seaborn
 scikit-learn>=1.2
 scipy
 jupyter
+
+imbalanced-learn
