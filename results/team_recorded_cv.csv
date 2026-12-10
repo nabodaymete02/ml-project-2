@@ -1,0 +1,11 @@
+family,setting,cv_pr_auc,cv_pr_auc_std,team_notebook
+Logistic Regression,"L1, C=0.1, class weight",0.4463,0.0126,02_logistic_regression
+Logistic Regression,"L2, C=1, class weight",0.4458,0.0128,02_logistic_regression
+LDA / QDA,"LDA, SVD solver",0.4455,0.0148,03_lda
+Naive Bayes,"Gaussian, var_smoothing 0.1",0.3686,0.0156,04_naive_bayes
+Decision Tree,"gini, min leaf 100, class weight",0.4385,0.0132,05_decision_tree
+Random Forest,"300 trees, min leaf 20, class weight",0.4677,0.0163,06_random_forest
+Gradient Boosting,"31 leaves, early stopping, class weight",0.4678,0.0143,07_gradient_boosting
+SVC,"linear, C=0.01, class weight",0.4417,0.0122,08_svm
+SVC,"exact RBF, C=0.3, gamma 0.01, class weight",0.4176,0.0124,08_svm
+Neural Network,"MLP, 64 units",0.4529,0.0162,09_neural_network

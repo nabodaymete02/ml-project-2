@@ -1,0 +1,13 @@
+family,setting,source,cv_pr_auc,models2,team,chosen
+Ensemble,soft voting,models2 notebook,0.4710860256937527,0.4710860256937527,,False
+Gradient Boosting,histogram,models2 notebook,0.4707916948060197,0.4707916948060197,0.4678,False
+Random Forest,random forest,models2 notebook,0.4671010708210991,0.4671010708210991,0.4677,True
+Bagging,bagged trees,models2 notebook,0.4636397423386055,0.4636397423386055,,False
+Logistic Regression,L2,models2 notebook,0.4556306246414587,0.4556306246414587,0.4463,False
+Neural Network,"MLP, 64 units",team notebook,0.4529,,0.4529,False
+SVC,linear,models2 notebook,0.45186116508859,0.45186116508859,0.4417,False
+LDA / QDA,LDA svd,models2 notebook,0.4515891495589653,0.4515891495589653,0.4455,False
+LR + unsupervised,GMM memberships + LR,models2 notebook,0.4513029781437052,0.4513029781437052,,False
+AdaBoost,boosted shallow trees,models2 notebook,0.450588383806455,0.450588383806455,,False
+Decision Tree,"gini, min leaf 100, class weight",team notebook,0.4385,0.4306972804205794,0.4385,False
+Naive Bayes,Categorical (all features),models2 notebook,0.4172548797415908,0.4172548797415908,0.3686,False
