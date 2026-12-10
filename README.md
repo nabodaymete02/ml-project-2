@@ -14,15 +14,33 @@ The data is not stored in this repository. See [data/README.md](data/README.md).
 
 1. `pip install -r requirements.txt`
 2. Download the data as described in [data/README.md](data/README.md).
-3. Open `notebooks/01_eda_preprocessing.ipynb`.
-4. Choose **Restart & Run All**.
+3. Open `notebooks/01_eda_preprocessing.ipynb` and choose **Restart & Run All**.
+4. Do the same for `notebooks/models2.ipynb` (about 17 minutes on 2 cores). It writes `models/` and `results/`.
+5. `python src/build_team_models.py` fits the neural network and decision tree shown in the app (a few seconds).
+
+Notebooks `02` to `09` hold the team experiments, one per model: logistic regression, LDA, naive Bayes, decision tree, random forest, gradient boosting, SVM (including the exact RBF kernel) and neural network.
+`results/best_models.csv` lists the version kept for each model; `results/team_recorded_cv.csv` has all team scores.
+The report is in `report/`.
+
+To load the saved model, put `src/` on the Python path, then `joblib.load("models/best_model.joblib")`.
+
+## Run the app
+
+From the project folder:
+
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+The app uses the saved models in `models/` and the tables in `results/`, so it does not need the data file or a retrain.
 
 ## Status
 
 - [x] Dataset identification and problem formulation
 - [x] Exploratory data analysis
 - [x] Preprocessing, train/test splits, leakage checks and dummy baseline
-- [ ] Modelling and imbalance handling
-- [ ] Campaign-variable analysis
-- [ ] App
-- [ ] Report
+- [x] Modelling and imbalance handling
+- [x] Campaign-variable analysis
+- [x] App
+- [x] Report
