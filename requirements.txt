@@ -7,3 +7,5 @@ scipy
 jupyter
 streamlit==1.68.0
 joblib
+
+imbalanced-learn
